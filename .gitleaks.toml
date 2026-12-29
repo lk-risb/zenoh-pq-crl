@@ -1,0 +1,7 @@
+[extend]
+useDefault = true
+
+# Zenoh's own throwaway `localhost` key, in the test code of upstream pull request 2910. Copied as it is; no router uses it.
+[[allowlists]]
+description = "zenoh's throwaway test key inside an upstream patch"
+paths = ['''patches/upstream-2910-tls-stream-mutex-1\.10\.2\.patch''']
